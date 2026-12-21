@@ -1,9 +1,12 @@
 {
   "manifest_version": 3,
   "name": "Uncheck Viewed Files on GitHub",
-  "version": "1.0",
-  "description": "Automatically unchecks viewed files on GitHub pull requests.",
-  "permissions": ["activeTab", "scripting"],
+  "version": "1.1",
+  "description": "Unchecks all viewed files on a GitHub pull request in one click.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
   "action": {
     "default_popup": "popup.html",
     "default_icon": {
@@ -11,11 +14,5 @@
       "48": "icon.png",
       "128": "icon.png"
     }
-  },
-  "content_scripts": [
-    {
-      "matches": ["*://github.com/*"],
-      "js": ["content.js"]
-    }
-  ]
+  }
 }
